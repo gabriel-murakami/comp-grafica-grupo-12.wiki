@@ -1,0 +1,1 @@
+https://github.com/Cheaterman/panda3d-kivy
